@@ -1,0 +1,107 @@
+:root {
+    color-scheme: light;
+
+    --bg-color: #f5f5f5;
+    --surface-color: #ffffff;
+    --text-color: #222222;
+    --secondary-text-color: #666666;
+    --border-color: #dddddd;
+    --input-bg: #ffffff;
+
+    --primary-color: #7774d6;
+    --primary-text: #ffffff;
+    --secondary-button-bg: #eeeef5;
+    --danger-bg: #fff0f0;
+    --danger-color: #d64545;
+
+    --success-bg: #e8f7ed;
+    --success-color: #267341;
+    --error-bg: #fdecec;
+    --error-color: #b83232;
+
+    --pinned-bg: #eeeaff;
+    --pinned-border: #7774d6;
+    --pinned-text: #625bc4;
+
+    --scrollbar-color: #c5c5d5;
+    --scrollbar-hover: #9999b5;
+
+    --shadow-color: rgba(0, 0, 0, 0.08);
+    --overlay-color: rgba(0, 0, 0, 0.45);
+
+    --bg-gradient:
+        radial-gradient(ellipse at 10% 0%, rgba(119, 116, 214, 0.10), transparent 45%),
+        radial-gradient(ellipse at 90% 100%, rgba(110, 160, 220, 0.09), transparent 45%);
+
+    --section-bg: rgba(255, 255, 255, 0.72);
+    --section-border: rgba(119, 116, 214, 0.12);
+    --section-shadow: 0 8px 32px rgba(60, 55, 120, 0.06);
+
+    --header-bg: rgba(255, 255, 255, 0.55);
+    --header-border: rgba(255, 255, 255, 0.25);
+
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+
+    --bg-color: #171923;
+    --surface-color: #222635;
+    --text-color: #f1f2f6;
+    --secondary-text-color: #aab0c0;
+    --border-color: #3a4050;
+    --input-bg: #1b2030;
+
+    --primary-color: #8581ed;
+    --primary-text: #ffffff;
+    --secondary-button-bg: #34394b;
+    --danger-bg: #482b32;
+    --danger-color: #ff8585;
+
+    --success-bg: #203c30;
+    --success-color: #8cdbab;
+    --error-bg: #482b32;
+    --error-color: #ff9999;
+
+    --pinned-bg: #373354;
+    --pinned-border: #8581ed;
+    --pinned-text: #c5c0ff;
+
+    --scrollbar-color: #50566a;
+    --scrollbar-hover: #70778e;
+
+    --shadow-color: rgba(0, 0, 0, 0.25);
+    --overlay-color: rgba(0, 0, 0, 0.7);
+
+
+    --bg-gradient:
+        radial-gradient(ellipse at 10% 0%, rgba(133, 129, 237, 0.13), transparent 45%),
+        radial-gradient(ellipse at 90% 100%, rgba(85, 130, 200, 0.10), transparent 45%);
+
+    --section-bg: rgba(34, 38, 53, 0.78);
+    --section-border: rgba(133, 129, 237, 0.14);
+    --section-shadow: 0 8px 32px rgba(0, 0, 0, 0.16);
+
+    --header-bg: rgba(23, 25, 35, 0.55);
+    --header-border: rgba(255, 255, 255, 0.06);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg-gradient), var(--bg-color);
+    background-attachment: fixed;
+    color: var(--text-color);
+}
+
+
+
+button,
+input,
+textarea {
+    font: inherit;
+}
